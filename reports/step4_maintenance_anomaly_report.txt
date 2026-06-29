@@ -1,0 +1,36 @@
+
+PV-BESS Maintenance-Oriented Anomaly Detection - Step 4
+
+Purpose:
+This step uses energy monitoring data to identify abnormal behaviour in a PV-BESS system.
+The analysis compares actual PV generation with expected PV generation and creates technical flags for maintenance review.
+
+Main anomaly types analysed:
+1. PV underperformance during high irradiance hours
+2. Midday PV generation drop, possible inverter trip
+3. Grid import spikes
+4. BESS not charging during PV surplus
+5. BESS not discharging during load deficit
+6. Battery SoC remaining near full or near minimum for many hours
+
+Results:
+- Total abnormal days detected: 365
+- High-priority PV investigation days: 4
+
+Technical interpretation:
+PV underperformance during high irradiance may indicate soiling, inverter issues, string mismatch, shading, sensor problems,
+curtailment, or incorrect system configuration.
+A midday sudden drop is more suspicious than a gradual seasonal reduction, because it may indicate inverter trip or temporary failure.
+Battery SoC patterns help understand whether the BESS is correctly sized and whether the EMS control strategy is effective.
+
+Recommended maintenance actions:
+- Check inverter alarms and event logs during flagged PV underperformance days
+- Compare string-level or inverter-level production if available
+- Check irradiance sensor quality and timestamp alignment
+- Verify EMS logic if the battery is not charging during surplus PV
+- Review battery sizing or discharge strategy if SoC remains near full for long periods
+- Review battery capacity or operating rules if SoC remains near minimum for long periods
+
+Conclusion:
+The analysis demonstrates how operational energy data can support predictive and corrective maintenance.
+It helps prioritize technical checks instead of sending maintenance teams without evidence.

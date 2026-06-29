@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Optional: ignore large raw data files
+# data/raw/
+
+# Keep output folders if useful for portfolio

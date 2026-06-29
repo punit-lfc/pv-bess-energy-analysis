@@ -1,0 +1,12 @@
+
+INTERVIEW PITCH - ITALIAN B1-B2
+
+Ho preparato un mini-progetto tecnico per dimostrare le mie competenze su fotovoltaico, accumulo, simulazione energetica e analisi dati.
+
+Il progetto parte da una baseline oraria PV-load senza batteria. Poi aggiunge un BESS con capacità, potenza, efficienza e limiti di SoC. Ho simulato carica e scarica ora per ora, calcolando import/export da rete, autoconsumo, autosufficienza e cicli equivalenti.
+
+Dopo la simulazione tecnica, ho fatto una valutazione economica con costo energia, prezzo di export, CAPEX, O&M, risparmio netto e payback.
+
+Infine ho aggiunto una parte di manutenzione data-driven, dove identifico sottoperformance fotovoltaica, possibili problemi inverter, picchi di import e comportamento anomalo della batteria.
+
+Questo progetto mostra il mio modo di lavorare: parto dai dati, costruisco un modello semplice ma chiaro, controllo i KPI, valuto l’impatto economico e trasformo i risultati in decisioni tecniche.

@@ -1,0 +1,26 @@
+
+PV-BESS Techno-Economic Evaluation - Step 3
+
+Economic assumptions:
+- Electricity purchase price: 0.24 EUR/kWh
+- Export price: 0.08 EUR/kWh
+- BESS capacity: 150 kWh
+- BESS CAPEX: 75500.00 EUR
+- Annual O&M cost: 1132.50 EUR/year
+
+Main results:
+- Net annual energy cost without BESS: 57189.69 EUR/year
+- Net annual energy cost with BESS: 56067.36 EUR/year
+- Gross annual saving: 1122.34 EUR/year
+- Net annual saving after O&M: -10.16 EUR/year
+- Simple payback period: Not profitable years
+- Lifetime net benefit over 10 years: -75601.65 EUR
+
+Technical interpretation:
+The BESS reduces grid import by storing surplus PV generation and using it later when the load is higher than PV production.
+However, the economic value depends strongly on the difference between electricity purchase price and export price, battery CAPEX,
+battery utilisation, efficiency losses, and annual O&M cost.
+
+Conclusion:
+The BESS is technically useful if it increases self-consumption and reduces grid import.
+It is economically attractive only if the annual net saving is high enough to recover the investment within an acceptable payback period.
